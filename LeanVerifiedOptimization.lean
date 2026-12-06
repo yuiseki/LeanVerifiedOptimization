@@ -1,3 +1,5 @@
-import LeanVerifiedOptimization.Basic
+import LeanVerifiedOptimization.Soundness
+import LeanVerifiedOptimization.Tests
 import LeanVerifiedOptimization.Regression.Tammes3Data
 import LeanVerifiedOptimization.Regression.Square3Data
+import LeanVerifiedOptimization.Regression.Theorems

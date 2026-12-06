@@ -6,7 +6,9 @@ kernel-checked certificate into infeasibility of a polynomial constraint
 system or a global bound on an objective. Intended as a shared base for exact
 work on the Tammes, spherical covering and circle packing problems.
 
-Status: v0 targets are stated, not yet proved.
+Status: all 14 v0 targets of `Goal.lean` are proved in
+`VerifiedOptimization.Proved` (statements taken by `type_of%`, axioms
+`propext`, `Classical.choice`, `Quot.sound` only).
 
 - `Goal.lean`: frozen definitions and target theorems (with `sorry`).
 - `INDEX.md`: the assets to reuse, with exact declarations and lines.
