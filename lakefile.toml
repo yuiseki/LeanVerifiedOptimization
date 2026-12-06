@@ -1,0 +1,24 @@
+name = "lean-verified-optimization"
+version = "0.1.0"
+defaultTargets = ["LeanVerifiedOptimization", "Goal"]
+# Mathlib and LeanComputationalGeometry are not module-system libraries yet.
+allowNonModules = true
+
+# Finished, proved library code. Never contains `sorry`.
+[[lean_lib]]
+name = "LeanVerifiedOptimization"
+
+# The frozen target statements (definitions and `sorry` theorems).
+[[lean_lib]]
+name = "Goal"
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.35.0"
+
+# Exact rational interval arithmetic (`Ival`, `IExpr`, `ieval_mem`).
+[[require]]
+name = "LeanComputationalGeometry"
+git = "https://github.com/yuiseki/LeanComputationalGeometry.git"
+rev = "c7fbe4930c9d5ae1476f559c3ad2eac59d81fee6"
