@@ -15,7 +15,7 @@ Paths are relative to this repository; dependencies live in `.lake/packages/`.
 
 Only `LeanComputationalGeometry.Interval.Arith` is built from LCG (about
 10 s). Build commands are wrapped in the resource limit used on this machine:
-`systemd-run --user --scope -q -p MemoryMax=8G -p MemorySwapMax=0 -p CPUQuota=400% -- lake build`.
+`systemd-run --user --scope -q -p MemoryMax=16G -p MemorySwapMax=0 -p CPUQuota=800% -- lake build`.
 
 ## Core statement (what v0 proves)
 
